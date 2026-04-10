@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "272092394068",
+    "project_id": "vocaai-90d35",
+    "storage_bucket": "vocaai-90d35.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:272092394068:android:478335f9bfe6f73c1c33c1",
+        "android_client_info": {
+          "package_name": "com.example.voca"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyATiPb7OdRtGU7xE0UQt5Ns5bLXNKi1yCk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
